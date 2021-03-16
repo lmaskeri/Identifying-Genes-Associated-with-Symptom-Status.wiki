@@ -4,7 +4,7 @@ This project aims to find associations between homologous genes across various s
 
 The stages of this project reflect the following pipeline for genomic annotation: Assembled genomes of various strains from the same bacterial species will be annotated using the software Prokka. GFF3 Files from Prokka will then be appropriately formatted for pan genome identification software. Using either Anvi’o or Roary, a pan genome across all strains of the bacterial species being analyzed will be generated. From this pan genome, a list of homologous genes from all strains will be accumulated into a list in order for testing against symptoms of patient samples. For all bacterial strains, a presence/absence matrix will be created that denotes which homologous genes are within, or not within, strains with certain symptoms (or lack of symptoms as the control). This will allow for the association between homologous genes across various strains of a bacterial species and the disease or symptom that they may cause to be identified.
 
-The success of this project will ultimately aid in determining the reason that some strains of the same bacterial species can cause symptoms or diseases while some do not. This is a time old question as the microbial world is constantly evolving and mutations arise that can contribute to diseases unknown to the clinical and biological world. Some questions that this project will aim to answer will be the percent presence of homologous genes within each bacterial strain that either contributes, or does not contribute to a certain disease or symptom. Statistical analysis can also give incite to how frequent these genes occur within strains from patient samples that do or do not have symptoms or a disease. A control group where there is no symptom or disease present within the samples will be used to make further comparisons. 
+The success of this project will ultimately aid in determining the reason that some strains of the same bacterial species can cause symptoms or diseases while some do not. This is a time old question as the microbes are constantly evolving and mutations arise that can contribute to diseases unknown to the clinical and biological world. Some questions that this project will aim to answer will be the percent presence of homologous genes within each bacterial strain that either contributes, or does not contribute to a certain disease or symptom. Statistical analysis can also give incite to how frequent these genes occur within strains from patient samples that do or do not have symptoms or a disease. A control group where there is no symptom or disease present within the samples will be used to make further comparisons. 
 
 ## **Context:**
 
@@ -29,6 +29,6 @@ This project will not be focusing on multiple species of bacteria. I.e. this wil
 
 **Broad Overview:**
 
-![Project 5 Overview](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/project5_broad_overview.jpg?raw=true)
-
+![Project 5 Overview](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Statusblob/main/img/project5_broad_overview.jpg|alt=project5_broad_overview)
+#https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat
 
