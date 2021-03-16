@@ -27,8 +27,83 @@ This project will not be focusing on multiple species of bacteria. I.e. this wil
 
 ## **Proposed Solution:**
 
-**Broad Overview:**
+### **Broad Overview:**
 
 ![Project 5 Overview](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/project5_broad_overview.jpg)
+
+## **Detailed Steps of Proposed Solution:**
+
+### **1. Create assembly dataset using [[SPAdes|http://cab.spbu.ru/files/release3.12.0/manual.html]] and construct CSV symptom dataset**
+
+**OUTPUT:**
+- Assembled genomes in multi-fasta format (.fa)
+- CSV file containing each clinical sample, strain present and symptom type 
+
+Possible symptom types for test dataset:
+
+	OAB = Overactive bladder 
+
+	UTI = Urinary Tract Infection
+
+	UUI = Urgency Urinary Incontinence
+
+	no LUTS = No Lower Urinary Tract Symptoms
+
+### **2. Run [[Prokka|https://github.com/tseemann/prokka]] on assembled contigs for each strain**
+
+**OUTPUT:** 
+
+- PROKKA.gff file (GFF3 File)
+- Multi-genbank file (.gbk)
+
+### **3. Parse and and reformat Prokka annotated GFF3 Files for [[Anvi’o|https://merenlab.org/2016/06/22/anvio-tutorial-v2/]]** 
+
+Script: gff_parser.py from the [Meren Lab] (https://merenlab.org/2017/05/18/working-with-prokka/) 
+
+**OUTPUT:**
+
+- Formatted GFF3 Assembly Files
+
+### **4. [[Import|https://merenlab.org/2017/05/18/working-with-prokka/]]  formatted GFF3 Files into Anvi’o to identify pan genome across all bacterial strains using the [[Anvi’o pangenomic workflow|https://merenlab.org/2016/11/08/pangenomics-v2/]]**
+
+Software Required:
+
+- NCBI’s [[blastp|https://www.ncbi.nlm.nih.gov/books/NBK279671/]], [[MCL|https://micans.org/mcl/]], and [[muscle|https://www.drive5.com/muscle/manual/install.html]]
+	
+**INPUT:** 
+
+- GFF3 Files
+- Anvi’o Contigs Database
+- BAM files for alignments
+
+**OUTPUT:**
+
+- Pan genome database (.db) for genes across all strains
+
+### **5. Create a Python script that generates a presence/absence matrix for each strain (which genes are present or absent within them)**
+
+**OUTPUT:**
+
+- CSV file containing a presence/absence matrix for all strains
+
+### **6. Test for Association of Disease or Symptom**
+
+#### First Write Python script to answer quantitative questions such as:
+
+- “Gene X is present in strains from patients with symptom 1 and absent from patients without symptom 1”
+- “Gene X is absent in strains from patients with symptom 1 and present in strains from patients without symptom 1”
+
+In order to do this, the presence/absence matrix will be traversed for each strain along with the CSV file holding the specific symptom type (or lack thereof) for each patient sample.
+
+An example of this would be the creation of the list of genes present in ALL patients with symptom 1, and another list of genes present for all patients without symptom 1. Using these two lists allows us to check for each gene in order to answer these two questions.
+
+#### Next, Write an R script in order to answer statistical questions such as:
+
+- “Gene X is more frequently present in strains from patients with symptom 1 than in strains from patients without symptom 1”
+- “Gene X is less frequently present in strains from  patients with symptom 1 than in strains from patients without symptom 1”
+		
+Using the list created from the Python script above, determine if each gene being “more” or “less” frequent in patients with or without symptoms/disease are statistically significant.
+
+Note: These association questions can be expanded or condense based on the number of symptom groups and if there is a control group used in the experiment.
 
 
