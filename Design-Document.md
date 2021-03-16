@@ -109,3 +109,7 @@ Note: These association questions can be expanded or condensed based on the numb
 ## **Milestones**
 
 [Milestones](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/Milestones.pdf)
+
+![Milestone Part 1](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/Part%201%20Milestones.jpg)
+
+![Milestones Part 2](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/Part%202%20Milestones.jpg)
