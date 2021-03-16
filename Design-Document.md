@@ -29,6 +29,6 @@ This project will not be focusing on multiple species of bacteria. I.e. this wil
 
 **Broad Overview:**
 
-![Project 5 Overview](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Statusblob/main/img/project5_broad_overview.jpg|alt=project5_broad_overview)
-#https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat
+![Project 5 Overview](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/project5_broad_overview.jpg)
+
 
