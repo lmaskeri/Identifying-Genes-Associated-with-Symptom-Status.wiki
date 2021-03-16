@@ -104,7 +104,7 @@ An example of this would be the creation of the list of genes present in ALL pat
 		
 Using the list created from the Python script above, determine if each gene being “more” or “less” frequent in patients with or without symptoms/disease are statistically significant.
 
-Note: These association questions can be expanded or condense based on the number of symptom groups and if there is a control group used in the experiment.
+Note: These association questions can be expanded or condensed based on the number of symptom groups and if there is a control group used in the experiment.
 
 ## **Milestones**
 
