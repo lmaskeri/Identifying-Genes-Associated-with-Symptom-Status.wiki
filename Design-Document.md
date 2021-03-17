@@ -41,13 +41,13 @@ This project will not be focusing on multiple species of bacteria. I.e. this wil
 
 Possible symptom types for test dataset:
 
-	OAB = Overactive bladder 
+	0 = No Lower Urinary Tract Symptoms (no LUTS)
 
-	UTI = Urinary Tract Infection
+	1 = Overactive bladder (OAB)
 
-	UUI = Urgency Urinary Incontinence
+	2 = Urinary Tract Infection (UTI)
 
-	no LUTS = No Lower Urinary Tract Symptoms
+	3 = Urgency Urinary Incontinence (UUI)
 
 ### **2. Run [[Prokka|https://github.com/tseemann/prokka]] on assembled contigs for each strain**
 
@@ -108,11 +108,11 @@ Note: These association questions can be expanded or condensed based on the numb
 
 ## **Milestones**
 
-For PDF link: [Milestones](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/Milestones.pdf)
+PDF link: [Milestones](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/Milestones.pdf)
 
-| Week Number          	| Laura 	| Sarah 	| Zihan 	| Things Due! 	|
+| Week #              	| Laura 	| Sarah 	| Zihan 	| Things Due! 	|
 |-	|-	|-	|-	|-	|
-| Week 9 <br><br>(3/16, 3/18) 	| -Finish Design Doc<br>-Construct csv file with symptoms<br>-Work on python script to create dataset -> Repo 	| Create list of Accession #’s<br><br>Work on python script to create dataset -> Repo<br><br>Work on Python script for downloading annotated genomes from NCBI 	| Prep Research Anvi’o:https://merenlab.org/2016/06/22/anvio-tutorial-v2/ (obtain commands and formatting requirements)<br><br>Start Putting Together Presentation Slides (Introduction, Implementation Plan)-> Repo 	| Tues 3/16 -- Design Doc<br><br>Thurs 3/18  -- Repo Check #1<br><br>Week Goals: <br><br>Turn in Design Doc<br><br>Finish creating test dataset (both annotations and CSV file with symptoms<br><br>Upload Design Doc and dataset to Repo<br><br>Make sure all have contributed to Repo by Thurs 	|
+| Week 9 <br><br>(3/16, 3/18) 	| Finish Design Doc<br><br>Construct csv file with symptoms<br><br>Work on python script to create dataset -> Repo 	| Create list of Accession #’s<br><br>Work on python script to create dataset -> Repo<br><br>Work on Python script for downloading annotated genomes from NCBI 	| Prep Research Anvi’o:https://merenlab.org/2016/06/22/anvio-tutorial-v2/ <br>(obtain commands and formatting requirements)<br><br>Start Putting Together Presentation Slides (Introduction, Implementation Plan)-> Repo 	| Tues 3/16 -- Design Doc<br><br>Thurs 3/18  -- Repo Check #1<br><br>Week Goals: <br><br>Turn in Design Doc<br><br>Finish creating test dataset (both annotations and CSV file with symptoms<br><br>Upload Design Doc and dataset to Repo<br><br>Make sure all have contributed to Repo by Thurs 	|
 | Week 10<br><br>(3/23, 3/25)   	| Format annotated fasta files -> Repo<br><br>Run Anvi’o<br><br>Present (⅓) 	| Format annotated fasta files -> Repo<br><br>Run Anvi’o<br><br>Present (⅓) 	| Finish Presentation Slides (Weekly Milestones)-> Repo<br><br>Present (⅓)<br><br>Plan out python parser design for creating pres/abs matrix 	| Initial Group Presentation!!<br><br>Week Goals: <br><br>By Tues have Slides Ready<br><br>Format annotated fasta files for use in Anvi’o<br><br>Obtain pan genome using Anvi’o 	|
 | Week 11<br><br>(3/30, 4/1) 	| (First half of week) Write python script for creating pres/abs matrix<br><br>(second half of week) Start python script for symptom analysis 	| (First half of week) Write python script for creating pres/abs matrix<br><br>Present 5-min Group Progress Presentation 	| (First half of week) Write python script for creating pres/abs matrix<br><br>(second half of week) Start python script for symptom analysis 	| Thurs 4/1 -- 5-min Group Progress Presentation<br><br>Week Goals: <br><br>Have presence/absence matrix uploaded to Repo by Thurs<br><br>Started python script for testing association quantitatively 	|
 | Week 12<br><br>(4/6, 4/8) 	| Python script for symptom association testing <br><br>Rough Draft App Note 	| Python script for symptom association testing <br><br>Rough Draft App Note 	| Python script for symptom association testing <br><br>Rough Draft App Note 	| Thurs 4/8 -- Repo Check #2<br><br>Week Goals: <br><br>Answer presence and absence questions for association testing <br><br>Push all code to Repo 	|
