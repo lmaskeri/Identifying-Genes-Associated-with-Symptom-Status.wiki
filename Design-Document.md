@@ -108,6 +108,8 @@ Note: These association questions can be expanded or condensed based on the numb
 
 ## **Initial Presentation Link**
 
+https://docs.google.com/presentation/d/1L5sATRGqHNb32mtIS8txKUlqP_ezhuKKso6_YRucLfc/edit#slide=id.p
+
 ## **Milestones**
 
 PDF link: [Milestones](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/Milestones.pdf)
