@@ -106,6 +106,8 @@ Using the list created from the Python script above, determine if each gene bein
 
 Note: These association questions can be expanded or condensed based on the number of symptom groups and if there is a control group used in the experiment.
 
+## **Initial Presentation Link**
+
 ## **Milestones**
 
 PDF link: [Milestones](https://github.com/lmaskeri/Identifying-Genes-Associated-with-Symptom-Status/blob/main/wiki-images/Milestones.pdf)
